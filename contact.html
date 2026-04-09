@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - AC Milan Shop</title>
+  <link rel="stylesheet" href="asset/css/main.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <h1 class="logo">AC Milan Shop</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="login.html" id="auth-link">Đăng nhập</a></li>
+        <li><a href="contact.html" class="active">Liên hệ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="trang-lon">
+    <h4 class="form-title">Nhập thông tin</h4>
+
+    <form id="registerForm" action="index.html" method="get">
+      <div class="div1">
+        <div class="o1">
+          <label>Họ và tên</label>
+          <input type="text" placeholder="Nguyễn Văn A">
+        </div>
+        <div class="o2">
+          <label>Giới tính</label>
+          <select>
+            <option selected>-- Chọn --</option>
+            <option>Nam</option>
+            <option>Nữ</option>
+            <option>Khác</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="div2">
+        <label>Ngày sinh</label>
+        <input type="date">
+      </div>
+
+      <div class="div3">
+        <div class="o1">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="example@gmail.com" required>
+        </div>
+        <div class="o2">
+          <label>Điện thoại</label>
+          <input type="text" placeholder="0123-456-789">
+        </div>
+      </div>
+
+      <div class="div4">
+        <label for="username">Tên đăng nhập</label>
+        <input type="text" id="username" name="username" placeholder="Tên tài khoản" required minlength="6">
+      </div>
+
+      <div class="div5">
+        <div class="o1">
+          <label for="password">Mật khẩu</label>
+          <input type="password" id="password" autocomplete="new-password" required>
+        </div>
+        <div class="o2">
+          <label for="confirmPassword">Xác nhận mật khẩu</label>
+          <input type="password" id="confirmPassword" autocomplete="new-password" required>
+        </div>
+      </div>
+
+      <div class="div6">
+        <label>
+          <input type="checkbox"> Tôi đồng ý với <a href="#">điều khoản</a>
+        </label>
+      </div>
+
+      <div class="div7">
+        <button type="submit" class="btn btn-submit">Gửi thông tin</button>
+        <button type="reset" class="btn btn-reset">Xóa tất cả</button>
+      </div>
+    </form>
+  </div>
+
+  <form class="contact-form-wrap">
+    <section class="contact">
+      <h2>Liên hệ</h2>
+      <p>Email: <a href="mailto:hoangnguyen041009@gmail.com">hoangnguyen041009@gmail.com</a></p>
+      <p>SĐT: 0948722196</p>
+      <p>
+        <a href="#">Facebook</a> |
+        <a href="#">Zalo</a> |
+        <a href="#">Instagram</a>
+      </p>
+    </section>
+  </form>
+
+  <footer>
+    <p>© 2025 AC Milan Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="asset/js/register.js"></script>
+  <script src="asset/js/auth.js"></script>
+</body>
+
+</html>

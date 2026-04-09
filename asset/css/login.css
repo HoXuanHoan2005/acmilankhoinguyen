@@ -1,0 +1,168 @@
+/* Trang đăng nhập — tối giản (nền trắng, viền dưới ô nhập, nút đỏ) */
+:root {
+  --login-red: #c8102e;
+  --login-red-dark: #a30d25;
+  --login-text: #1a1a1a;
+  --login-label: #9a9a9a;
+  --login-line: #d0d0d0;
+}
+
+body.login-body {
+  margin: 0;
+  min-height: 100vh;
+  background: #ffffff;
+  color: var(--login-text);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.login-simple {
+  max-width: 360px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 64px 28px 48px;
+  box-sizing: border-box;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 48px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.login-brand-logo {
+  width: 56px;
+  height: auto;
+  display: block;
+}
+
+.login-brand-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--login-text);
+}
+
+.login-form {
+  width: 100%;
+}
+
+.login-line-field {
+  margin-bottom: 28px;
+}
+
+.login-line-field label {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--login-label);
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+
+.login-line-field input {
+  width: 100%;
+  padding: 10px 0 12px;
+  font-size: 1rem;
+  color: var(--login-text);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--login-line);
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+.login-line-field input::placeholder {
+  color: #c4c4c4;
+}
+
+.login-line-field input:focus {
+  outline: none;
+  border-bottom-color: var(--login-text);
+}
+
+.login-forgot-line {
+  text-align: center;
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+}
+
+.login-forgot-line a {
+  color: var(--login-label);
+  text-decoration: none;
+}
+
+.login-forgot-line a:hover {
+  color: var(--login-text);
+  text-decoration: underline;
+}
+
+.login-btn-red {
+  display: block;
+  width: 100%;
+  margin-top: 36px;
+  padding: 16px 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: var(--login-red);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-btn-red:hover {
+  background: var(--login-red-dark);
+}
+
+.login-btn-red:active {
+  opacity: 0.95;
+}
+
+.login-register-line {
+  text-align: center;
+  margin: 40px 0 0;
+  font-size: 0.9rem;
+  color: var(--login-text);
+}
+
+.login-register-line a {
+  color: var(--login-red);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-register-line a:hover {
+  text-decoration: underline;
+}
+
+.login-back-min {
+  text-align: center;
+  margin-top: 32px;
+  font-size: 0.8125rem;
+}
+
+.login-back-min a {
+  color: var(--login-label);
+  text-decoration: none;
+}
+
+.login-back-min a:hover {
+  color: var(--login-text);
+  text-decoration: underline;
+}
+
+@media (max-width: 400px) {
+  .login-simple {
+    padding: 40px 20px 36px;
+  }
+
+  .login-brand {
+    margin-bottom: 40px;
+  }
+}

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AC Milan Shop - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="asset/css/main.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <h1>AC Milan Shop</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="login.html" id="auth-link">Đăng nhập</a></li>
+        <li><a href="contact.html">Liên hệ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="home">
+    <div class="banner">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Logo_of_AC_Milan.svg/250px-Logo_of_AC_Milan.svg.png">
+      <h2>Chào mừng đến với AC Milan Shop</h2>
+      <p>Nơi dành cho các fan hâm mộ AC Milan đến từ Việt Nam</p>
+    </div>
+  </section>
+  <div id="carouselExampleControlsNoTouching" class="carousel slide" data-bs-touch="false">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://store.acmilan.com/cdn/shop/files/Homepage_Desk_ENG_3000x1320_5.jpg?v=1774426693&width=2175"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://store.acmilan.com/cdn/shop/files/Homepage_Desk_3000x1320_ENG-1_1.jpg?v=1773998591&width=2175"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://store.acmilan.com/cdn/shop/files/Home_page_3000x1320__2.jpg?v=1772004874&width=2175"
+          class="d-block w-100" style="width: max; height: 827px;" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControlsNoTouching"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControlsNoTouching"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <section class="shop-selection container" aria-label="Danh mục sản phẩm">
+    <h2 class="selection-title">Khám phá danh mục</h2>
+    <p class="selection-sub">Gợi ý theo cấu trúc cửa hàng chính thức — chọn nhanh loại sản phẩm bạn quan tâm</p>
+    <section class="products container">
+      <h2>Sản phẩm nổi bật</h2>
+      <div class="product-list" id="spnoibat"></div>
+    </section>
+  </section>
+
+  <section class="index-select index-select-1 container-fluid" aria-label="Selection 1">
+    <div class="index-wrap index-grid-4">
+      <article class="index-card tall">
+        <img
+          src="https://store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_MODRIC_3_daa99c18-9d6b-4ec7-8966-1473400ba912_750x960_crop_center.jpg?v=1772012361%20400w,%20//store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_MODRIC_3_daa99c18-9d6b-4ec7-8966-1473400ba912_600x.jpg?v=1772012361%20600w,%20//store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_MODRIC_3_68ace212-3131-4f76-a4b5-e99f59cb7a3d_900x.jpg?v=1772012348%20900w"
+          alt="Home Kit AC Milan">
+        <div class="index-overlay">
+          <h3>HOME KIT</h3>
+          <a href="products.html" class="index-btn">DISCOVER</a>
+        </div>
+      </article>
+      <article class="index-card tall">
+        <img
+          src="//store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_LEAO_2_f933a472-17ab-437b-9657-f1e5ff29ae18_750x960_crop_center.jpg?v=1772012442 400w, //store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_LEAO_2_f933a472-17ab-437b-9657-f1e5ff29ae18_600x.jpg?v=1772012442 600w, //store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_LEAO_2_c5f1ab74-1771-4e6f-9109-1067f0af1461_900x.jpg?v=1772012434 900w"
+          alt="Away Kit AC Milan">
+        <div class="index-overlay">
+          <h3>AWAY KIT</h3>
+          <a href="products.html" class="index-btn">DISCOVER</a>
+        </div>
+      </article>
+      <article class="index-card tall">
+        <img
+          src="//store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_PULISIC_2_2e28a9f6-babd-4aeb-9063-3ce6fdae98b2_750x960_crop_center.jpg?v=1772012538 400w, //store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_PULISIC_2_2e28a9f6-babd-4aeb-9063-3ce6fdae98b2_600x.jpg?v=1772012538 600w, //store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_PULISIC_2_5c7f3bd5-4b6f-4afd-bec9-2e6853987c25_900x.jpg?v=1772012528 900w"
+          alt="Retro AC Milan">
+        <div class="index-overlay">
+          <h3>RETRO LINE</h3>
+          <a href="products.html" class="index-btn">DISCOVER</a>
+        </div>
+      </article>
+      <article class="index-card tall">
+        <img
+          src="//store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_MAIGNAN_3_db1718bb-b36c-4865-801d-472ff7bedb8f_750x960_crop_center.jpg?v=1772012589 400w, //store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_MAIGNAN_3_db1718bb-b36c-4865-801d-472ff7bedb8f_600x.jpg?v=1772012589 600w, //store.acmilan.com/cdn/shop/files/Landing_Shop_by_player_MAIGNAN_3_f1869fd2-b37f-43e9-ab6a-049b435694cd_900x.jpg?v=1772012586 900w"
+          alt="Goalkeeper AC Milan">
+        <div class="index-overlay">
+          <h3>GOALKEEPER</h3>
+          <a href="products.html" class="index-btn">DISCOVER</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="index-select index-select-2 container-fluid" aria-label="Selection 2">
+    <div class="index-wrap index-grid-3">
+      <article class="index-card medium">
+        <img
+          src="//store.acmilan.com/cdn/shop/files/Blocco_collectionV1_2240x2400_ENG_578c1be7-d4a5-459e-94d0-c7842aa8b195_750x960_crop_center.jpg?v=1772007783 400w, //store.acmilan.com/cdn/shop/files/Blocco_collectionV1_2240x2400_ENG_578c1be7-d4a5-459e-94d0-c7842aa8b195_600x.jpg?v=1772007783 600w, //store.acmilan.com/cdn/shop/files/Blocco_collectionV1_2240x2400_ENG_578c1be7-d4a5-459e-94d0-c7842aa8b195_900x.jpg?v=1772007783 900w, //store.acmilan.com/cdn/shop/files/Blocco_collectionV1_2240x2400_ENG_578c1be7-d4a5-459e-94d0-c7842aa8b195_1200x.jpg?v=1772007783 1200w">
+        <div class="index-overlay">
+          <h3>SLAM JAM COLLECTION</h3>
+          <a href="products.html" class="index-btn">DISCOVER</a>
+        </div>
+      </article>
+      <article class="index-card medium sale-card">
+        <img src="https://store.acmilan.com/cdn/shop/files/Homepage_Desk_3000x1320_ENG-1_1.jpg?v=1773998591&width=2175"
+          alt="Spring Sales">
+        <div class="index-overlay">
+          <h3>SPRING SALES</h3>
+          <p>UP TO 60% OFF</p>
+          <a href="products.html" class="index-btn">DISCOVER</a>
+        </div>
+      </article>
+      <article class="index-card medium">
+        <img
+          src="//store.acmilan.com/cdn/shop/files/Blocco_Collection_ENG_2240x2400_3_750x960_crop_center.jpg?v=1774426694 400w, //store.acmilan.com/cdn/shop/files/Blocco_Collection_ENG_2240x2400_3_600x.jpg?v=1774426694 600w, //store.acmilan.com/cdn/shop/files/Blocco_Collection_ENG_2240x2400_3_900x.jpg?v=1774426694 900w, //store.acmilan.com/cdn/shop/files/Blocco_Collection_ENG_2240x2400_3_1200x.jpg?v=1774426694 1200w"
+          alt="Training Collection">
+        <div class="index-overlay">
+          <h3>TRAINING COLLECTION</h3>
+          <a href="products.html" class="index-btn">DISCOVER</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="index-select index-select-3" aria-label="Selection 3">
+    <div class="index-retro-banner">
+      <img src="https://store.acmilan.com/cdn/shop/files/Home_page_3000x1320__2.jpg?v=1772004874&width=2175"
+        alt="Retro Collection Banner">
+      <div class="index-overlay center">
+        <h3>RETRO COLLECTION</h3>
+        <a href="products.html" class="index-btn ghost">Discover now</a>
+      </div>
+    </div>
+
+    <div class="index-gift-card container">
+      <h2>GIFT OUR ROSSONERO GIFT CARD</h2>
+      <div class="index-gift-wrap">
+        <img
+          src="//store.acmilan.com/cdn/shop/files/Gift_Card_3_200x.png?v=1770116181 200w, //store.acmilan.com/cdn/shop/files/Gift_Card_3_300x.png?v=1770116181 300w, //store.acmilan.com/cdn/shop/files/Gift_Card_3_400x.png?v=1770116181 400w, //store.acmilan.com/cdn/shop/files/Gift_Card_3_600x.png?v=1770116181 600w, //store.acmilan.com/cdn/shop/files/Gift_Card_3_700x.png?v=1770116181 700w, //store.acmilan.com/cdn/shop/files/Gift_Card_3_800x.png?v=1770116181 800w, //store.acmilan.com/cdn/shop/files/Gift_Card_3_900x.png?v=1770116181 900w, //store.acmilan.com/cdn/shop/files/Gift_Card_3_1000x.png?v=1770116181 1000w"
+          alt="AC Milan Gift Card">
+        <div class="index-gift-info">
+          <p>Chọn mệnh giá quà tặng cho fan AC Milan</p>
+          <div class="gift-amounts">
+            <span>€25</span><span>€50</span><span>€100</span><span>€150</span><span>€200</span>
+          </div>
+          <a href="products.html" class="index-btn">ADD TO CART</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="index-select index-select-4" aria-label="Selection 4">
+    <div class="container">
+      <h2 class="best-title">TAKE A CLOSE LOOK AT OUR BEST SELLERS</h2>
+      <div class="best-grid">
+        <article class="best-item"><img
+            src="https://cdn.flbx.io/image/eyJrZXkiOiJhSFIwY0hNNkx5OTNkM2N1YVc1emRHRm5jbUZ0TG1OdmJTOXdMMFJUVlcxb1dteHBRWGs0THc9PS8wIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjo2NDB9fX0="
+            alt="Best seller 1"></article>
+        <article class="best-item"><img
+            src="https://cdn.flbx.io/image/eyJrZXkiOiJhSFIwY0hNNkx5OTNkM2N1YVc1emRHRm5jbUZ0TG1OdmJTOXdMMFJUUzB0MldtMURSMnh3THc9PS8wIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjo2NDB9fX0="
+            alt="Best seller 2"></article>
+        <article class="best-item"><img
+            src="https://cdn.flbx.io/image/eyJrZXkiOiJhSFIwY0hNNkx5OTNkM2N1YVc1emRHRm5jbUZ0TG1OdmJTOXdMMFJUVUdSUmQxaEJRekJUTHc9PS8wIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjo2NDB9fX0="
+            alt="Best seller 3"></article>
+        <article class="best-item"><img
+            src="https://cdn.flbx.io/image/eyJrZXkiOiJhSFIwY0hNNkx5OTNkM2N1YVc1emRHRm5jbUZ0TG1OdmJTOXdMMFJTZHpOTGVXOXBUamhGTHc9PS8wIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjo2NDB9fX0="
+            alt="Best seller 4"></article>
+        <article class="best-item"><img
+            src="https://cdn.flbx.io/image/eyJrZXkiOiJhSFIwY0hNNkx5OTNkM2N1YVc1emRHRm5jbUZ0TG1OdmJTOXdMMFJUVUc4MU5GTnBVRWwxTHc9PS8xIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjo2NDB9fX0="
+            alt="Best seller 5"></article>
+      </div>
+    </div>
+  </section>
+
+  <script src="asset/js/chatbase.js"></script>
+
+  <footer class="index-footer" aria-label="Selection 5">
+    <div class="index-footer-top">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Logo_of_AC_Milan.svg/250px-Logo_of_AC_Milan.svg.png"
+        alt="AC Milan logo">
+      <p>#ALWAYSMILAN</p>
+      <p>#SEMPREMILAN</p>
+    </div>
+    <div class="index-footer-cols container">
+      <div>
+        <h4>AC MILAN</h4>
+        <p>Official fan store dành cho Rossoneri tại Việt Nam, cập nhật áo đấu, đồ tập luyện và phụ kiện chính thức.</p>
+      </div>
+      <div>
+        <h4>PURCHASE</h4>
+        <a href="products.html">Purchase</a>
+        <a href="products.html">Payment Methods</a>
+        <a href="products.html">Shipments</a>
+      </div>
+      <div>
+        <h4>HELP</h4>
+        <a href="login.html">Log In</a>
+        <a href="contact.html">Request return</a>
+        <a href="contact.html">Help Center</a>
+      </div>
+      <div>
+        <h4>NEWSLETTER</h4>
+        <p>Nhận ưu đãi độc quyền và thông tin bộ sưu tập mới.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Nhập email của bạn">
+          <button type="button">Sign up</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="asset/js/sanpham.js"></script>
+  <script src="asset/js/hienthisanpham.js"></script>
+  <script src="asset/js/auth.js"></script>
+</body>
+
+</html>

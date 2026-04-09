@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - AC Milan Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="asset/css/main.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <h1 class="logo">AC Milan Shop</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="login.html" id="auth-link">Đăng nhập</a></li>
+        <li><a href="contact.html">Liên hệ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <section class="products container">
+    <h2>Sản phẩm</h2>
+    <div class="product-list" id="product-list"></div>
+  </section>
+
+  <footer class="index-footer" aria-label="Selection 5">
+    <div class="index-footer-top">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Logo_of_AC_Milan.svg/250px-Logo_of_AC_Milan.svg.png"
+        alt="AC Milan logo">
+      <p>#ALWAYSMILAN</p>
+      <p>#SEMPREMILAN</p>
+    </div>
+    <div class="index-footer-cols container">
+      <div>
+        <h4>AC MILAN</h4>
+        <p>Official fan store dành cho Rossoneri tại Việt Nam, cập nhật áo đấu, đồ tập luyện và phụ kiện chính thức.</p>
+      </div>
+      <div>
+        <h4>PURCHASE</h4>
+        <a href="products.html">Purchase</a>
+        <a href="products.html">Payment Methods</a>
+        <a href="products.html">Shipments</a>
+      </div>
+      <div>
+        <h4>HELP</h4>
+        <a href="login.html">Log In</a>
+        <a href="contact.html">Request return</a>
+        <a href="contact.html">Help Center</a>
+      </div>
+      <div>
+        <h4>NEWSLETTER</h4>
+        <p>Nhận ưu đãi độc quyền và thông tin bộ sưu tập mới.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Nhập email của bạn">
+          <button type="button">Sign up</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+  <script src="asset/js/sanpham.js"></script>
+  <script src="asset/js/hienthisanpham.js"></script>
+  <script src="asset/js/auth.js"></script>
+</body>
+
+</html>
